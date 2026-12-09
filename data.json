@@ -106,8 +106,14 @@
       "date": "2026-12-09",
       "carId": "terrence",
       "note": ""
+    },
+    {
+      "id": "4fd47950-1d51-4abd-a1cc-4075bfc89570",
+      "date": "2026-12-10",
+      "carId": "terrence",
+      "note": ""
     }
   ],
   "payments": [],
-  "updatedAt": "2026-12-09T16:55:47.567Z"
+  "updatedAt": "2026-12-09T16:56:01.701Z"
 }
